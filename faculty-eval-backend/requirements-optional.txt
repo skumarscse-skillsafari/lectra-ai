@@ -1,0 +1,6 @@
+# Optional dependencies for enhanced video analysis
+# Requires Python 3.10+ due to JAX dependency
+# Install with: pip install -r requirements-optional.txt
+
+mediapipe==0.10.11
+
